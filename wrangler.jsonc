@@ -1,0 +1,6 @@
+{
+  // Cloudflare Workers static site. Everything in ./public is served as-is.
+  "name": "pilgrims-progress",
+  "compatibility_date": "2025-11-01",
+  "assets": { "directory": "./public" }
+}
